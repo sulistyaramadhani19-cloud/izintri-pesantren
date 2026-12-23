@@ -1,0 +1,6 @@
+{
+  "name": "IZINTRI",
+  "description": "Sistem Informasi Administrasi Perizinan dan Kepulangan Santri Berbasis Digital untuk pondok pesantren.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
